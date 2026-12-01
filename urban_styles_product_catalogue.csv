@@ -1,0 +1,13 @@
+product_id,product_name,target_customer,category,available_colours,available_sizes,price_ksh,sample_stock_quantity
+US001,Classic Crew T-Shirt,Men,T-shirt,"Black, White, Navy","S, M, L, XL, XXL",800,18
+US002,Women's Basic Top,Women,Top,"Black, White, Beige","XS, S, M, L, XL",950,14
+US003,Slim Fit Jeans,Men,Jeans,"Dark Blue, Black","28, 30, 32, 34, 36, 38",2200,12
+US004,High-Waist Jeans,Women,Jeans,"Blue, Black","26, 28, 30, 32, 34",2400,10
+US005,Casual Shirt,Men,Shirt,"White, Blue, Checked","S, M, L, XL, XXL",1500,9
+US006,Floral Day Dress,Women,Dress,"Floral, Black","S, M, L, XL",2500,8
+US007,Pleated Midi Skirt,Women,Skirt,"Black, Brown, Beige","XS, S, M, L, XL",1800,7
+US008,Pullover Hoodie,Unisex,Hoodie,"Grey, Black, Maroon","S, M, L, XL, XXL",2800,11
+US009,Lightweight Jacket,Unisex,Jacket,"Black, Olive","M, L, XL, XXL",3500,6
+US010,Kids Cotton T-Shirt,Children,T-shirt,"Red, Blue, White","2-3Y, 4-5Y, 6-7Y, 8-9Y",650,20
+US011,Kids Casual Trousers,Children,Trousers,"Navy, Khaki","2-3Y, 4-5Y, 6-7Y, 8-9Y",1100,13
+US012,Chino Trousers,Men,Trousers,"Khaki, Navy, Black","30, 32, 34, 36, 38",2100,8

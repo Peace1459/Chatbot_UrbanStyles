@@ -1,0 +1,241 @@
+question_id,raw_question,intent
+1,hello,greeting
+2,Hi there!,greeting
+3,"HEY, GOOD MORNING!!!",greeting
+4,"hello, is anyone available?",greeting
+5,good afternoon,greeting
+6,hey fashion store,greeting
+7,"Hii, i need some help",greeting
+8,HELLO!!!,greeting
+9,is anyone there?,greeting
+10,"good evening, can you help me?",greeting
+11,"hi, welcome me please",greeting
+12,hey there,greeting
+13,morning!,greeting
+14,hello shop,greeting
+15,can i talk to someone?,greeting
+16,Hi. I have a question,greeting
+17,  heyyy  ,greeting
+18,good day,greeting
+19,"hello, are you online?",greeting
+20,HEY!!!,greeting
+21,Do you have men's jeans?,product_availability
+22,Are dresses available?,product_availability
+23,Do you sell sneakers?,product_availability
+24,I want to know if you have jackets,product_availability
+25,DO YOU HAVE SKIRTS???,product_availability
+26,Is a black hoodie in stock?,product_availability
+27,Can I get a white shirt?,product_availability
+28,Do you stock children's clothes?,product_availability
+29,Are cargo pants available?,product_availability
+30,Do you have summer tops?,product_availability
+31,"I need a pair of trousers, do you sell them?",product_availability
+32,Is the denim jacket available?,product_availability
+33,Do you have handbags?,product_availability
+34,  Are there any sweaters?  ,product_availability
+35,Can I buy a blazer from your shop?,product_availability
+36,Do you sell official shoes?,product_availability
+37,I am looking for a red dress,product_availability
+38,Do you have leggings?,product_availability
+39,Is this product available?,product_availability
+40,which clothes are currently in stock?,product_availability
+41,How much are your jeans?,product_price
+42,What is the price of a dress?,product_price
+43,HOW MUCH DO THE JACKETS COST???,product_price
+44,How expensive are your shirts?,product_price
+45,Tell me the cost of your trousers,product_price
+46,What do I pay for a hoodie?,product_price
+47,Are your skirts affordable?,product_price
+48,How much is a pair of sneakers?,product_price
+49,What are your prices like?,product_price
+50,Can you tell me the price of that blazer?,product_price
+51,  How much does the red dress cost?  ,product_price
+52,price of cargo pants please,product_price
+53,What is the cheapest item you sell?,product_price
+54,How much should I budget for jeans?,product_price
+55,Do you have clothes under KSh 2000?,product_price
+56,What is the cost of a sweater?,product_price
+57,Give me the price list,product_price
+58,How much is this top?,product_price
+59,Are the handbags expensive?,product_price
+60,WHAT ARE YOUR PRICES?,product_price
+61,Do you have size small?,size_availability
+62,Is XL available?,size_availability
+63,What sizes do your jeans come in?,size_availability
+64,Do you stock size ina?,size_availability
+65,I need a medium shirt,size_availability
+66,Do you have size 12 dresses?,size_availability
+67,Which sizes are available?,size_availability
+68,  Can I get trousers in size 34?  ,size_availability
+69,Is XXL in stock?,size_availability
+70,Do you have large hoodies?,size_availability
+71,What is the biggest size you carry?,size_availability
+72,Are there clothes in extra small?,size_availability
+73,"I wear size 30, do you have it?",size_availability
+74,Can I get this in medium?,size_availability
+75,Do your dresses come in plus sizes?,size_availability
+76,What size options do you offer?,size_availability
+77,Is small available for this top?,size_availability
+78,I need a large jacket,size_availability
+79,Do you have size 8?,size_availability
+80,WHICH SIZES DO YOU HAVE???,size_availability
+81,What types of clothes do you sell?,product_categories
+82,Do you sell both men's and women's wear?,product_categories
+83,What can I buy at your shop?,product_categories
+84,Do you have children's fashion?,product_categories
+85,  Show me your clothing categories  ,product_categories
+86,What products are in your store?,product_categories
+87,Do you sell accessories too?,product_categories
+88,Do you stock formal wear?,product_categories
+89,Do you have casual outfits?,product_categories
+90,What kind of fashion items do you offer?,product_categories
+91,Can I find shoes and clothes there?,product_categories
+92,Do you sell bags?,product_categories
+93,What collections do you have?,product_categories
+94,Do you have office outfits?,product_categories
+95,I want to see your product range,product_categories
+96,Which clothing sections do you have?,product_categories
+97,Do you sell sportswear?,product_categories
+98,Do you have clothes for kids and adults?,product_categories
+99,What items are available in the shop?,product_categories
+100,LIST YOUR PRODUCT CATEGORIES,product_categories
+101,Can I pay using M-Pesa?,payment_methods
+102,  Do you accept cash?  ,payment_methods
+103,Which payment methods do you take?,payment_methods
+104,Can I pay by bank transfer?,payment_methods
+105,Is M-Pesa accepted?,payment_methods
+106,Can I pay when my order arrives?,payment_methods
+107,Do you accept card payments?,payment_methods
+108,How can I pay for my clothes?,payment_methods
+109,Can I pay with mpesa?,payment_methods
+110,Do you allow cash on delivery?,payment_methods
+111,What are your payment options?,payment_methods
+112,Can I use my debit card?,payment_methods
+113,Is payment made before delivery?,payment_methods
+114,Do you accept mobile money?,payment_methods
+115,Can I pay in cash at the shop?,payment_methods
+116,How do customers make payments?,payment_methods
+117,Do you take visa cards?,payment_methods
+118,Can I pay through my phone?,payment_methods
+119,  Which payment options are available?  ,payment_methods
+120,HOW DO I PAY?,payment_methods
+121,Do you deliver to Nairobi?,delivery
+122,Can you deliver to Kiambu?,delivery
+123,How much is delivery?,delivery
+124,Do you offer home delivery?,delivery
+125,Can you send my order outside Nairobi?,delivery
+126,How long does delivery take?,delivery
+127,Do you deliver to Mombasa?,delivery
+128,Can I get same day delivery?,delivery
+129,Where do you deliver?,delivery
+130,Is delivery available in Kenya?,delivery
+131,Can you send clothes to my office?,delivery
+132,Do you charge for shipping?,delivery
+133,How many days will my parcel take?,delivery
+134,Can you deliver to Westlands?,delivery
+135,Do you deliver upcountry?,delivery
+136,  What areas do you cover?  ,delivery
+137,Can I collect my order instead?,delivery
+138,Is there a delivery fee?,delivery
+139,Do you ship to Nakuru?,delivery
+140,TELL ME ABOUT YOUR DELIVERY,delivery
+141,Can I return an item?,return_policy
+142,What is your return policy?,return_policy
+143,Can I exchange a dress that does not fit?,return_policy
+144,"I received the wrong size, what should I do?",return_policy
+145,Do you offer refunds?,return_policy
+146,Can I bring back damaged clothes?,return_policy
+147,How many days do I have to return an item?,return_policy
+148,Can I exchange my jeans?,return_policy
+149,What happens if my order is faulty?,return_policy
+150,Can I return something I bought yesterday?,return_policy
+151,Do you accept exchanges?,return_policy
+152,I want to return my purchase,return_policy
+153,  Can I get my money back?  ,return_policy
+154,What if the clothes do not fit?,return_policy
+155,Are sale items returnable?,return_policy
+156,Can I swap this shirt for another size?,return_policy
+157,How do I request an exchange?,return_policy
+158,"I got a damaged item, can it be replaced?",return_policy
+159,Do you allow returns after delivery?,return_policy
+160,EXPLAIN YOUR REFUND POLICY,return_policy
+161,Do you have any discounts?,discounts_offers
+162,Are there offers this week?,discounts_offers
+163,Can I get a discount?,discounts_offers
+164,Do you offer student discounts?,discounts_offers
+165,Are jeans on sale?,discounts_offers
+166,Any special promotions?,discounts_offers
+167,Do you have a sale today?,discounts_offers
+168,Can I buy two items at a lower price?,discounts_offers
+169,Are there discounts for bulk purchases?,discounts_offers
+170,  What offers are available?  ,discounts_offers
+171,Do you give loyalty discounts?,discounts_offers
+172,Is there a promotion on dresses?,discounts_offers
+173,Can you reduce the price?,discounts_offers
+174,Are there seasonal sales?,discounts_offers
+175,Do you have clearance items?,discounts_offers
+176,Any deals on jackets?,discounts_offers
+177,How can I know about your offers?,discounts_offers
+178,Do you offer coupons?,discounts_offers
+179,Is there a discount for new customers?,discounts_offers
+180,TELL ME ABOUT YOUR CURRENT OFFERS,discounts_offers
+181,Where is your shop located?,store_location
+182,What is your physical address?,store_location
+183,How do I get to your store?,store_location
+184,Are you located in Nairobi?,store_location
+185,Where can I find your boutique?,store_location
+186,Share your shop location,store_location
+187,  Which area is your store in?  ,store_location
+188,Can I visit your shop?,store_location
+189,Where are you based?,store_location
+190,Give me directions to your store,store_location
+191,Is your shop in the CBD?,store_location
+192,Where is your outlet?,store_location
+193,What is your location?,store_location
+194,Can you send me a map pin?,store_location
+195,How do I reach your shop?,store_location
+196,Do you have a physical store?,store_location
+197,Where can I come to buy clothes?,store_location
+198,PLEASE SHARE YOUR ADDRESS,store_location
+199,Are you near the town centre?,store_location
+200,Where are your premises?,store_location
+201,What time do you open?,opening_hours
+202,Are you open on Sundays?,opening_hours
+203,When do you close?,opening_hours
+204,  What are your working hours?  ,opening_hours
+205,Is the shop open today?,opening_hours
+206,Do you open on Saturdays?,opening_hours
+207,What time can I visit?,opening_hours
+208,Are you open during public holidays?,opening_hours
+209,Tell me your business hours,opening_hours
+210,When does your store start operating?,opening_hours
+211,Can I come in the evening?,opening_hours
+212,Do you operate on weekends?,opening_hours
+213,What time do you close on weekdays?,opening_hours
+214,Are you open right now?,opening_hours
+215,When can I find you at the shop?,opening_hours
+216,Do you open early in the morning?,opening_hours
+217,What are your opening and closing times?,opening_hours
+218,Is the boutique open tomorrow?,opening_hours
+219,Do you work on public holidays?,opening_hours
+220,PLEASE TELL ME YOUR OPENING HOURS,opening_hours
+221,  Thank you  ,goodbye_thanks
+222,Thanks for your help!,goodbye_thanks
+223,Okay bye,goodbye_thanks
+224,Goodbye,goodbye_thanks
+225,THANKS A LOT!!!,goodbye_thanks
+226,"That is all, thank you",goodbye_thanks
+227,See you later,goodbye_thanks
+228,I appreciate your help,goodbye_thanks
+229,Have a nice day,goodbye_thanks
+230,Bye for now,goodbye_thanks
+231,Thank you so much,goodbye_thanks
+232,"Cool, that's all",goodbye_thanks
+233,"Alright, bye",goodbye_thanks
+234,"Thanks, you have been helpful",goodbye_thanks
+235,Talk to you later,goodbye_thanks
+236,No more questions,goodbye_thanks
+237,"I am done, thanks",goodbye_thanks
+238,  Cheers  ,goodbye_thanks
+239,Okay thank you bye,goodbye_thanks
+240,GOODBYE,goodbye_thanks
